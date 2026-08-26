@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kortex AI — Автономная оркестрация задач и рабочих процессов</title>
+  <meta name="description" content="Kortex AI объединяет ваши инструменты в интеллектуальные автономные пайплайны. Экономьте сотни часов командной работы.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Background Glow & Grid Canvas -->
+  <div class="ambient-glow glow-top"></div>
+  <div class="ambient-glow glow-middle"></div>
+  <div class="ambient-glow glow-bottom"></div>
+  <div class="grid-overlay"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon-wrapper">
+          <svg class="logo-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <span class="logo-text">Kortex<span class="logo-badge">AI</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#features" class="nav-link">Возможности</a>
+        <a href="#how-it-works" class="nav-link">Как работает</a>
+        <a href="#pricing" class="nav-link">Тарифы</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#pricing" class="btn btn-ghost btn-sm">Вход</a>
+        <a href="#cta" class="btn btn-primary btn-sm">
+          <span>Начать бесплатно</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Меню">
+          <svg class="burger-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Asymmetric 2-Column Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        
+        <!-- Left Column (approx 58% width): Left-aligned copy, distinct CTA hierarchy, trust proof -->
+        <div class="hero-left reveal">
+          <h1 class="hero-title">
+            Автоматизируйте рутину. <br>
+            <span class="accent-text">Фокусируйтесь на создании.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Интеллектуальный AI-движок для продуктовых и инженерных команд. 
+            Объединяйте разрозненные API, базы данных и сервисы в самообучающиеся пайплайны за считанные минуты.
+          </p>
+
+          <!-- CTA Buttons with distinct visual weights: Large primary button + lightweight text link with arrow -->
+          <div class="hero-cta-group">
+            <a href="#pricing" class="btn btn-primary btn-hero-main">
+              <span>Попробовать бесплатно</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            
+            <a href="#how-it-works" class="hero-link-secondary">
+              <span class="play-icon-circle">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                </svg>
+              </span>
+              <span>Смотреть 2-минутное демо</span>
+              <svg class="arrow-hover-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Trust Meta Row -->
+          <div class="hero-trust-row">
+            <div class="trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Без привязки карты</span>
+            </div>
+            <div class="trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>14 дней полный триал</span>
+            </div>
+            <div class="trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>SOC2 & GDPR</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column (approx 42% width): Stylized Live Product Mini-Dashboard Panel -->
+        <div class="hero-right reveal">
+          <div class="hero-panel glass-card">
+            
+            <!-- Panel Header -->
+            <div class="panel-header">
+              <div class="panel-title-group">
+                <span class="live-status-pill">
+                  <span class="pulse-indicator"></span>
+                  Live Автопилот
+                </span>
+                <span class="panel-tag font-mono">14 агентов онлайн</span>
+              </div>
+              <div class="panel-controls">
+                <span class="p-dot red"></span>
+                <span class="p-dot yellow"></span>
+                <span class="p-dot green"></span>
+              </div>
+            </div>
+
+            <!-- Metrics Widgets Row -->
+            <div class="panel-metrics-grid">
+              <div class="panel-metric-card">
+                <span class="metric-label">Точность пайплайнов</span>
+                <div class="metric-value-row">
+                  <span class="metric-num font-mono">99.8%</span>
+                  <span class="metric-trend up">+1.4%</span>
+                </div>
+              </div>
+              <div class="panel-metric-card">
+                <span class="metric-label">Сэкономлено времени</span>
+                <div class="metric-value-row">
+                  <span class="metric-num font-mono">42.5 ч</span>
+                  <span class="metric-trend highlight">в неделю</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Active Task Live Widget -->
+            <div class="panel-active-task">
+              <div class="task-header">
+                <div class="task-icon-box">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2a4 4 0 0 1 4 4c0 .8-.2 1.5-.6 2.1l2.3 2.3c1.2-.6 2.6-.4 3.6.6a4 4 0 0 1-5.7 5.7l-2.3-2.3c-.6.4-1.3.6-2.1.6a4 4 0 0 1-4-4c0-.8.2-1.5.6-2.1L5.5 6.6c-1.2.6-2.6.4-3.6-.6a4 4 0 0 1 5.7-5.7l2.3 2.3c.6-.4 1.3-.6 2.1-.6z"></path>
+                  </svg>
+                </div>
+                <div class="task-info">
+                  <div class="task-title">Release Sync & Auto-Changelog</div>
+                  <div class="task-sub">Триггер: PR #1084 merged • GitHub → Slack</div>
+                </div>
+                <span class="task-badge font-mono">Claude 3.7</span>
+              </div>
+              
+              <!-- Real-time Progress Bar -->
+              <div class="task-progress-wrap">
+                <div class="task-progress-bar">
+                  <div class="task-progress-fill"></div>
+                </div>
+                <div class="task-progress-labels font-mono">
+                  <span>Синтез релиз-ноутс & синхронизация</span>
+                  <span class="accent-text">94%</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Live Agent Execution Stream -->
+            <div class="panel-stream">
+              <div class="stream-header font-mono">
+                <span>AGENT EXECUTION STREAM</span>
+                <span class="t-green">● 14:02:18 ms</span>
+              </div>
+              <div class="terminal-body font-mono">
+                <div class="terminal-row"><span class="t-green">✔ [14:02:16]</span> Webhook verified: <code>kortex-core/v2.5</code></div>
+                <div class="terminal-row"><span class="t-orange">⚡ [14:02:17]</span> Extracted 14 diff commits, 3 updates</div>
+                <div class="terminal-row"><span class="t-amber">→ [14:02:18]</span> Updating Linear #ENG-482 & Slack channel...</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Integrations / Tech Cloud Bar -->
+      <div class="container hero-integrations-wrap reveal">
+        <div class="trusted-section">
+          <p class="trusted-title">Интегрируется за секунды с вашим технологическим стеком</p>
+          <div class="logo-cloud">
+            <div class="tech-tag">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              <span>GitHub</span>
+            </div>
+            <div class="tech-tag">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+              <span>Linear</span>
+            </div>
+            <div class="tech-tag">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span>Notion</span>
+            </div>
+            <div class="tech-tag">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+              <span>PostgreSQL</span>
+            </div>
+            <div class="tech-tag">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+              <span>Slack</span>
+            </div>
+            <div class="tech-tag">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              <span>OpenAI API</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Возможности платформы</span>
+          <h2 class="section-title">Создан для скорости, <span class="accent-text">точности и масштаба</span></h2>
+          <p class="section-subtitle">
+            Всё необходимое для того, чтобы передать механические рутинные процессы интеллектуальным AI-агентам под полным вашим контролем.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <div class="feature-card glass-card reveal">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="4"></circle>
+                <line x1="4.93" y1="4.93" x2="9.17" y2="9.17"></line>
+                <line x1="14.83" y1="14.83" x2="19.07" y2="19.07"></line>
+                <line x1="14.83" y1="9.17" x2="19.07" y2="4.93"></line>
+                <line x1="4.93" y1="19.07" x2="9.17" y2="14.83"></line>
+              </svg>
+            </div>
+            <h3 class="feature-heading">Автономные AI-агенты</h3>
+            <p class="feature-desc">
+              Агенты понимают контекст ваших репозиториев и задач, принимают решения в рамках заданных политик и выполняют комплексные многошаговые действия.
+            </p>
+            <div class="feature-footer">
+              <span class="feature-tag">Zero-Shot Reasoning</span>
+            </div>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-card glass-card reveal">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </div>
+            <h3 class="feature-heading">Визуальный Flow-билдер</h3>
+            <p class="feature-desc">
+              Стройте цепочки автоматизации простым перетаскиванием блоков или текстовыми командами. Мгновенный предпросмотр результата в реальном времени.
+            </p>
+            <div class="feature-footer">
+              <span class="feature-tag">Drag & Drop + Natural Lang</span>
+            </div>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-card glass-card reveal">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-heading">Мультимодельный роутинг</h3>
+            <p class="feature-desc">
+              Kortex автоматически выбирает оптимальную LLM (Claude, GPT-4o, DeepSeek, локальные модели) под конкретную подзадачу для минимизации стоимости и задержки.
+            </p>
+            <div class="feature-footer">
+              <span class="feature-tag">Smart Model Routing</span>
+            </div>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="feature-card glass-card reveal">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-heading">Human-in-the-Loop контроль</h3>
+            <p class="feature-desc">
+              Устанавливайте контрольные точки подтверждения. Критические действия (деплой в прод, списание баланса) требуют вашего аппрува в 1 клик через Slack или Telegram.
+            </p>
+            <div class="feature-footer">
+              <span class="feature-tag">One-click Approvals</span>
+            </div>
+          </div>
+
+          <!-- Feature 5 -->
+          <div class="feature-card glass-card reveal">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path>
+                <line x1="4" y1="22" x2="4" y2="15"></line>
+              </svg>
+            </div>
+            <h3 class="feature-heading">200+ готовых интеграций</h3>
+            <p class="feature-desc">
+              Двусторонний обмен данными с базами данных, трекерами задач, CRM, облачными провайдерами и кастомными Webhook/gRPC эндпоинтами.
+            </p>
+            <div class="feature-footer">
+              <span class="feature-tag">REST / GraphQL / Webhooks</span>
+            </div>
+          </div>
+
+          <!-- Feature 6 -->
+          <div class="feature-card glass-card reveal">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3 class="feature-heading">Корпоративная безопасность</h3>
+            <p class="feature-desc">
+              Шифрование данных по стандарту AES-256, изоляция памяти пайплайнов, детальные аудит-логи и возможность self-hosted развертывания в вашем VPC.
+            </p>
+            <div class="feature-footer">
+              <span class="feature-tag">SOC2 • HIPAA • On-Prem</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section how-it-works-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Простой старт</span>
+          <h2 class="section-title">Как работает <span class="accent-text">Kortex AI</span></h2>
+          <p class="section-subtitle">
+            От первой идеи до полностью автономной рабочей экосистемы всего за 3 простых шага.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <!-- Step 1 -->
+          <div class="step-card glass-card reveal">
+            <div class="step-header">
+              <div class="step-badge">Шаг 01</div>
+              <div class="step-icon-box">
+                <svg class="step-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="step-title">Подключите ваши сервисы</h3>
+            <p class="step-desc">
+              Авторизуйте нужные сервисы (GitHub, Slack, Notion, БД) в 1 клик через безопасный OAuth 2.0 без необходимости писать кастомные коннекторы.
+            </p>
+            <div class="step-demo-box">
+              <div class="step-pill"><span class="dot-green"></span> GitHub: Подключено</div>
+              <div class="step-pill"><span class="dot-green"></span> Slack: 2 канала</div>
+              <div class="step-pill"><span class="dot-green"></span> PostgreSQL: read-only</div>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="step-card glass-card reveal">
+            <div class="step-header">
+              <div class="step-badge">Шаг 02</div>
+              <div class="step-icon-box">
+                <svg class="step-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+            </div>
+            <h3 class="step-title">Опишите задачу словами</h3>
+            <p class="step-desc">
+              Просто сформулируйте сценарий: <em>«Когда баг помечен как P0, создай ветку, собери логи из Datadog и назначь дежурного инженера»</em>. AI сам сгенерирует пайплайн.
+            </p>
+            <div class="step-demo-box font-mono">
+              <span class="prompt-prefix">AI Prompt:</span>
+              <span class="prompt-text">"Синхронизируй релизы с Linear и отправь сводку в Slack"</span>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="step-card glass-card reveal">
+            <div class="step-header">
+              <div class="step-badge">Шаг 03</div>
+              <div class="step-icon-box">
+                <svg class="step-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+              </div>
+            </div>
+            <h3 class="step-title">Запустите автопилот</h3>
+            <p class="step-desc">
+              Пайплайн запускается в фоновом режиме на отказоустойчивой инфраструктуре. Получайте прозрачные отчеты и отслеживайте метрики экономии времени команды.
+            </p>
+            <div class="step-demo-box">
+              <div class="metric-row">
+                <span>Сэкономлено времени:</span>
+                <strong class="text-accent">+42 часа/нед</strong>
+              </div>
+              <div class="metric-row">
+                <span>Успешных запусков:</span>
+                <strong class="text-accent">99.98%</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Прозрачные условия</span>
+          <h2 class="section-title">Тарифные планы под любые <span class="accent-text">масштабы задач</span></h2>
+          <p class="section-subtitle">
+            Начните бесплатно без кредитной карты. Переходите на командный тариф по мере роста нагрузки.
+          </p>
+
+          <!-- Billing Switcher -->
+          <div class="pricing-toggle-wrapper">
+            <span class="toggle-label" id="monthlyLabel">Ежемесячно</span>
+            <button class="toggle-switch" id="billingToggle" aria-label="Переключить период оплаты">
+              <span class="toggle-thumb"></span>
+            </button>
+            <span class="toggle-label" id="yearlyLabel">
+              Ежегодно
+              <span class="discount-badge">-20%</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tier 1: Starter -->
+          <div class="pricing-card glass-card reveal">
+            <div class="tier-header">
+              <h3 class="tier-name">Starter</h3>
+              <p class="tier-desc">Для индивидуальных разработчиков и первых экспериментов с автоматизацией.</p>
+            </div>
+            <div class="tier-price-box">
+              <div class="price-value" data-monthly="0 ₽" data-yearly="0 ₽">0 ₽</div>
+              <span class="price-period">навсегда бесплатно</span>
+            </div>
+            <a href="#cta" class="btn btn-secondary btn-full">Начать бесплатно</a>
+            <div class="tier-divider"></div>
+            <ul class="tier-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>До 5 активных пайплайнов</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>1 000 запусков в месяц</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Базовые AI-модели (GPT-4o mini, Haiku)</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Поддержка сообщества в Discord</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Tier 2: Pro (Featured) -->
+          <div class="pricing-card glass-card featured reveal">
+            <div class="featured-glow"></div>
+            <div class="featured-badge">Рекомендуемый</div>
+            <div class="tier-header">
+              <h3 class="tier-name">Pro Team</h3>
+              <p class="tier-desc">Для продуктовых команд, которым нужна максимальная скорость и мощные агенты.</p>
+            </div>
+            <div class="tier-price-box">
+              <div class="price-value" data-monthly="3 900 ₽" data-yearly="3 120 ₽">3 900 ₽</div>
+              <span class="price-period" data-monthly="в месяц / за пользователя" data-yearly="в месяц при оплате за год">в месяц / за пользователя</span>
+            </div>
+            <a href="#cta" class="btn btn-primary btn-full">
+              <span>Попробовать 14 дней триал</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <div class="tier-divider"></div>
+            <ul class="tier-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Неограниченно</strong> пайплайнов</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>50 000 запусков в месяц</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Флагманские модели (Claude 3.7 Sonnet, GPT-4o)</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Human-in-the-Loop аппрувы в Slack/Telegram</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Приоритетная поддержка 24/7 в чате</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Tier 3: Enterprise -->
+          <div class="pricing-card glass-card reveal">
+            <div class="tier-header">
+              <h3 class="tier-name">Enterprise</h3>
+              <p class="tier-desc">Для масштабных компаний с особыми требованиями к безопасности и комплаенсу.</p>
+            </div>
+            <div class="tier-price-box">
+              <div class="price-value" data-monthly="По запросу" data-yearly="По запросу">По запросу</div>
+              <span class="price-period">индивидуальный контракт</span>
+            </div>
+            <a href="#cta" class="btn btn-secondary btn-full">Связаться с отделом продаж</a>
+            <div class="tier-divider"></div>
+            <ul class="tier-features">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Неограниченные запуски и агенты</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Развертывание в вашем облаке (VPC / On-Prem)</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Поддержка собственных локальных LLM</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>SLA 99.99% и персональный инженер внедрения</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>SSO, SAML & кастомные политики доступа</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Частые вопросы</span>
+          <h2 class="section-title">Всё, что вам нужно <span class="accent-text">знать о Kortex</span></h2>
+        </div>
+
+        <div class="faq-accordion">
+          <!-- Question 1 -->
+          <div class="faq-item glass-card reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>Как обеспечивается безопасность конфиденциальных данных и кода?</span>
+              <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Ваши данные никогда не используются для обучения публичных моделей. Мы используем сквозное шифрование AES-256 в состоянии покоя и TLS 1.3 при передаче. Для корпоративных клиентов доступна опция изолированного VPC и Zero-Data Retention соглашения.
+              </p>
+            </div>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="faq-item glass-card reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>Нужно ли уметь программировать для настройки пайплайнов?</span>
+              <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Нет, базовые и продвинутые пайплайны можно собирать на чистом естественном языке или через визуальный блочный редактор. Однако для разработчиков доступен полноценный Code Step на TypeScript и Python, если вам потребуется нестандартная логика.
+              </p>
+            </div>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="faq-item glass-card reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>Чем Kortex отличается от Zapier или Make?</span>
+              <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Zapier и Make выполняют жесткие детерминированные условия (If/Else). Kortex использует автономные AI-агенты, способные анализировать неструктурированный контекст (диффы кода, длинные треды переписок, логи ошибок), динамически выбирать инструменты и самокорректироваться при сбоях.
+              </p>
+            </div>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="faq-item glass-card reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>Могу ли я подключить свои собственные API ключи (BYOK)?</span>
+              <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Да! В тарифах Pro и Enterprise вы можете привязать собственные ключи OpenAI, Anthropic, Google Vertex AI или OpenRouter, оплачивая вызовы напрямую провайдерам по себестоимости.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pre-Footer CTA Section -->
+    <section class="section cta-section" id="cta">
+      <div class="container">
+        <div class="cta-card glass-card reveal">
+          <div class="cta-glow"></div>
+          <div class="cta-content">
+            <span class="section-kicker">Быстрый старт за 2 минуты</span>
+            <h2 class="cta-title">Готовы освободить команду <br><span class="accent-text">от рутинных задач?</span></h2>
+            <p class="cta-subtitle">
+              Присоединяйтесь к тысячам инженеров и продуктовых менеджеров, которые уже автоматизируют рутину с Kortex AI.
+            </p>
+
+            <form class="cta-form" id="signupForm" onsubmit="event.preventDefault(); handleFormSubmit();">
+              <div class="input-wrapper">
+                <svg class="input-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <input type="email" id="emailInput" class="cta-input" placeholder="Введите ваш рабочий email" required>
+              </div>
+              <button type="submit" class="btn btn-primary btn-cta">
+                <span>Создать аккаунт</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </form>
+            <div id="formSuccessMessage" class="form-success-message">
+              🎉 Добро пожаловать! Ссылка для мгновенного доступа отправлена на ваш email.
+            </div>
+
+            <div class="cta-benefits">
+              <span>✦ 14 дней полного доступа</span>
+              <span>✦ Без привязки карты</span>
+              <span>✦ Отмена в 1 клик</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <div class="logo-icon-wrapper">
+            <svg class="logo-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <span class="logo-text">Kortex<span class="logo-badge">AI</span></span>
+        </a>
+        <p class="footer-tagline">
+          Интеллектуальная автономная оркестрация задач и пайплайнов для современных продуктовых команд.
+        </p>
+        <div class="system-status">
+          <span class="status-pulse-green"></span>
+          <span>Все системы работают штатно</span>
+        </div>
+      </div>
+
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <h4 class="footer-col-title">Продукт</h4>
+          <ul class="footer-list">
+            <li><a href="#features">Возможности</a></li>
+            <li><a href="#how-it-works">Как работает</a></li>
+            <li><a href="#pricing">Тарифные планы</a></li>
+            <li><a href="#">Шаблоны пайплайнов</a></li>
+            <li><a href="#">Интеграции</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Ресурсы</h4>
+          <ul class="footer-list">
+            <li><a href="#">Документация</a></li>
+            <li><a href="#">API Справочник</a></li>
+            <li><a href="#">Блог разработки</a></li>
+            <li><a href="#">Журнал релизов</a></li>
+            <li><a href="#">Статус серверов</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Компания</h4>
+          <ul class="footer-list">
+            <li><a href="#">О проекте</a></li>
+            <li><a href="#">Безопасность</a></li>
+            <li><a href="#">Политика конфиденциальности</a></li>
+            <li><a href="#">Условия использования</a></li>
+            <li><a href="mailto:team@kortex.ai">Контакты: team@kortex.ai</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="footer-copy">
+        © 2026 Kortex AI Technologies Inc. Все права защищены.
+      </div>
+      <div class="footer-socials">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+          </svg>
+        </a>
+        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+          </svg>
+        </a>
+        <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Discord">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6h0a14.5 14.5 0 0 0-4-1.25 10 10 0 0 0-.5 1.25 13.5 13.5 0 0 0-3 0 10 10 0 0 0-.5-1.25A14.5 14.5 0 0 0 6 6a15.7 15.7 0 0 0-2 11.25 15.5 15.5 0 0 0 4.5 2.25 11.8 11.8 0 0 0 1-1.6 9.7 9.7 0 0 1-1.6-.75c.13-.1.27-.2.4-.3a11.1 11.1 0 0 0 9.4 0c.13.1.27.2.4.3a9.7 9.7 0 0 1-1.6.75 11.8 11.8 0 0 0 1 1.6 15.5 15.5 0 0 0 4.5-2.25A15.7 15.7 0 0 0 18 6z"></path>
+            <circle cx="8.5" cy="12" r="1.5"></circle>
+            <circle cx="15.5" cy="12" r="1.5"></circle>
+          </svg>
+        </a>
+        <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Telegram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
